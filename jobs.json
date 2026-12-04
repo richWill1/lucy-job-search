@@ -1,37 +1,5 @@
 [
   {
-    "title": "Clerical Officer",
-    "company": "Wakefield Snapethorpe Primary School",
-    "location": "Wakefield Yorkshire and the Humber WF2 8AA",
-    "type": "Administration",
-    "hours": "full",
-    "pay": "See live advert",
-    "close": "2026-12-04",
-    "posted": "2026-11-16",
-    "deadline": "2026-12-04",
-    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
-    "url": "https://teaching-vacancies.service.gov.uk/jobs/clerical-officer-wakefield-snapethorpe-primary-school-wakefield",
-    "source": "Teaching Vacancies",
-    "lat": 53.712,
-    "lng": -1.478
-  },
-  {
-    "title": "Attendance and Welfare Officer",
-    "company": "Leeds City Academy",
-    "location": "Leeds Yorkshire and the Humber LS6 2LG",
-    "type": "Administration",
-    "hours": "full",
-    "pay": "See live advert",
-    "close": "2026-12-04",
-    "posted": "2026-11-20",
-    "deadline": "2026-12-04",
-    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
-    "url": "https://teaching-vacancies.service.gov.uk/jobs/attendance-and-welfare-officer-leeds-city-academy",
-    "source": "Teaching Vacancies — Leeds",
-    "lat": 53.8,
-    "lng": -1.55
-  },
-  {
     "title": "School Office Administrator",
     "company": "Castleford Academy",
     "location": "Castleford Yorkshire and the Humber WF10 4JQ",
@@ -256,6 +224,38 @@
     "lng": -1.55
   },
   {
+    "title": "Clerical Officer/Receptionist (XN02)",
+    "company": "Leeds Teaching Hospitals NHS Trust",
+    "location": "Leeds en LS9 7TF",
+    "type": "Customer service",
+    "hours": "part",
+    "pay": "£25,272–£25,272",
+    "close": "2026-12-17",
+    "posted": "2026-12-03",
+    "deadline": "2026-12-17",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://www.leedsjobs.com/job/TIpuFqv7/clerical-officerreceptionist-xn02",
+    "source": "Leeds Jobs",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
+    "title": "Senior Administration Officer - Yorkshire and the Humber Probation Service - Leeds - Full-Time",
+    "company": "HM Prison & Probation Service",
+    "location": "Leeds en",
+    "type": "Administration",
+    "hours": "part",
+    "pay": "£20,001–£40,000",
+    "close": "2026-12-18",
+    "posted": "2026-12-04",
+    "deadline": "2026-12-18",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://www.leedsjobs.com/job/EbCP7FwU/senior-administration-officer-yorkshire-and-the-humber-probation-service-leeds-fulltime",
+    "source": "Leeds Jobs",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
     "title": "Personal Assistant to SLT",
     "company": "Star Academies",
     "location": "Bradford West Yorkshire BD8 9AR",
@@ -283,6 +283,22 @@
     "deadline": "2026-12-22",
     "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
     "url": "https://www.leedsjobs.com/job/AXnPevVMF/document-services-administrator",
+    "source": "Leeds Jobs",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
+    "title": "Clerical Officer/Receptionist (XN02)",
+    "company": "Leeds Teaching Hospitals NHS Trust",
+    "location": "Leeds",
+    "type": "Customer service",
+    "hours": "part",
+    "pay": "See live advert",
+    "close": "2026-12-22",
+    "posted": "2026-12-02",
+    "deadline": "2026-12-22",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://www.leedsjobs.com/job/external-apply/TIpuFqv7",
     "source": "Leeds Jobs",
     "lat": 53.8,
     "lng": -1.55
@@ -608,6 +624,22 @@
     "lng": -1.55
   },
   {
+    "title": "PA and Office Manager (8028)",
+    "company": "Delta Academies Trust",
+    "location": "Knottingley West Yorkshire WF11 0EP",
+    "type": "Administration",
+    "hours": "part",
+    "pay": "£37,563–£40,444",
+    "close": "2027-01-03",
+    "posted": "2026-12-03",
+    "deadline": "2027-01-03",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://www.leedsjobs.com/job/external-apply/nfjFyGNv",
+    "source": "Leeds Jobs",
+    "lat": 53.712,
+    "lng": -1.478
+  },
+  {
     "title": "Office & Compliance Coordinator",
     "company": "Creative Support",
     "location": "Leeds Leeds",
@@ -619,6 +651,22 @@
     "deadline": "2027-01-03",
     "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
     "url": "https://www.leedsjobs.com/job/amYxCG4LF/office-compliance-coordinator",
+    "source": "Leeds Jobs",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
+    "title": "Community Health Administrator",
+    "company": "Heart Research UK",
+    "location": "Leeds Office (Onsite) LS3 1AB",
+    "type": "Administration",
+    "hours": "part",
+    "pay": "£10,000–£50,000",
+    "close": "2027-01-03",
+    "posted": "2026-12-04",
+    "deadline": "2027-01-03",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://www.leedsjobs.com/job/wX1Imhkv/community-health-administrator",
     "source": "Leeds Jobs",
     "lat": 53.8,
     "lng": -1.55
@@ -686,5 +734,21 @@
     "source": "Leeds Jobs",
     "lat": 53.712,
     "lng": -1.478
+  },
+  {
+    "title": "Receptionist/Administrator",
+    "company": "Meadowfield Primary School",
+    "location": "Leeds Yorkshire and the Humber LS9 0JY",
+    "type": "Customer service",
+    "hours": "part",
+    "pay": "See live advert",
+    "close": "2027-01-05",
+    "posted": "2026-12-01",
+    "deadline": "2027-01-05",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-e1996982-db9e-411d-a00a-c892f0dc095f",
+    "source": "Teaching Vacancies — Leeds",
+    "lat": 53.8,
+    "lng": -1.55
   }
 ]
