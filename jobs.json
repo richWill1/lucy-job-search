@@ -1,21 +1,5 @@
 [
   {
-    "title": "School Office Administrator",
-    "company": "Castleford Academy",
-    "location": "Castleford Yorkshire and the Humber WF10 4JQ",
-    "type": "Administration",
-    "hours": "full",
-    "pay": "£23,433-£25,311",
-    "close": "2026-12-07",
-    "posted": "2026-11-25",
-    "deadline": "2026-12-07",
-    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
-    "url": "https://teaching-vacancies.service.gov.uk/jobs/school-office-administrator-castleford-academy",
-    "source": "Teaching Vacancies",
-    "lat": 53.725,
-    "lng": -1.355
-  },
-  {
     "title": "Senior Finance Officer",
     "company": "Leodis Academies Trust",
     "location": "Wakefield None WF3 1QQ",
@@ -720,22 +704,6 @@
     "lng": -1.55
   },
   {
-    "title": "Community Health Administrator",
-    "company": "Heart Research UK",
-    "location": "Leeds Office (Onsite) LS3 1AB",
-    "type": "Administration",
-    "hours": "part",
-    "pay": "£25,900–£26,000",
-    "close": "2027-01-03",
-    "posted": "2026-12-04",
-    "deadline": "2027-01-03",
-    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
-    "url": "https://www.leedsjobs.com/job/wX1Imhkv/community-health-administrator",
-    "source": "Leeds Jobs",
-    "lat": 53.8,
-    "lng": -1.55
-  },
-  {
     "title": "Payroll Administrator",
     "company": "Marks Sattin (UK) Ltd",
     "location": "Leeds Leeds",
@@ -784,6 +752,22 @@
     "lng": -1.478
   },
   {
+    "title": "Administration Assistant",
+    "company": "Horbury Academy",
+    "location": "Wakefield Yorkshire and the Humber WF4 5HE",
+    "type": "Administration",
+    "hours": "full",
+    "pay": "See live advert",
+    "close": "2027-01-04",
+    "posted": "2026-12-07",
+    "deadline": "2027-01-04",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-horbury-academy-wakefield-west-yorkshire",
+    "source": "Teaching Vacancies",
+    "lat": 53.712,
+    "lng": -1.478
+  },
+  {
     "title": "Office Manager",
     "company": "Beckfoot Priestthorpe Primary School &amp; Nursery",
     "location": "Bingley West Yorkshire BD16 4JS",
@@ -800,6 +784,22 @@
     "lng": -1.478
   },
   {
+    "title": "Receptionist / Administrator",
+    "company": "Lawnswood School",
+    "location": "Leeds Yorkshire and the Humber LS16 5AG",
+    "type": "Customer service",
+    "hours": "full",
+    "pay": "See live advert",
+    "close": "2027-01-04",
+    "posted": "2026-12-07",
+    "deadline": "2027-01-04",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-lawnswood-school-leeds-west-yorkshire",
+    "source": "Teaching Vacancies — Leeds",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
     "title": "Temporary Admin Officer - Legal Administration Support Team",
     "company": "Brook Street",
     "location": "Leeds Leeds",
@@ -811,6 +811,22 @@
     "deadline": "2027-01-05",
     "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
     "url": "https://www.leedsjobs.com/job/lhkQvY04F/temporary-admin-officer-legal-administration-support-team",
+    "source": "Leeds Jobs",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
+    "title": "Community Health Administrator",
+    "company": "Heart Research UK",
+    "location": "Leeds Office (Onsite) LS3 1AB",
+    "type": "Administration",
+    "hours": "part",
+    "pay": "£25,900–£26,000",
+    "close": "2027-01-05",
+    "posted": "2026-12-07",
+    "deadline": "2027-01-05",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://www.leedsjobs.com/job/wX1Imhkv/community-health-administrator",
     "source": "Leeds Jobs",
     "lat": 53.8,
     "lng": -1.55
@@ -838,11 +854,27 @@
     "type": "Administration",
     "hours": "full",
     "pay": "£22,440–£22,440",
-    "close": "2027-01-06",
+    "close": "2027-01-07",
     "posted": "2026-12-05",
-    "deadline": "2027-01-06",
+    "deadline": "2027-01-07",
     "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
     "url": "https://www.leedsjobs.com/job/lP6yYJuGF/office-compliance-coordinator",
+    "source": "Leeds Jobs",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
+    "title": "Administrator",
+    "company": "Lucy Walker Recruitment Ltd",
+    "location": "Leeds Leeds",
+    "type": "Administration",
+    "hours": "full",
+    "pay": "See live advert",
+    "close": "2027-01-07",
+    "posted": "2026-12-06",
+    "deadline": "2027-01-07",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://www.leedsjobs.com/job/cdyMA9neF/administrator",
     "source": "Leeds Jobs",
     "lat": 53.8,
     "lng": -1.55
@@ -860,6 +892,22 @@
     "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
     "url": "https://www.jobs.ac.uk/job/DTW357/collections-librarian",
     "source": "jobs.ac.uk — Leeds",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
+    "title": "Administration Assistant – Finance and HR",
+    "company": "Bruntcliffe Academy",
+    "location": "Leeds Yorkshire and the Humber LS27 0LZ",
+    "type": "Administration",
+    "hours": "full",
+    "pay": "See live advert",
+    "close": "2027-12-07",
+    "posted": "2026-12-07",
+    "deadline": "2027-12-07",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-finance-and-hr",
+    "source": "Teaching Vacancies — Leeds",
     "lat": 53.8,
     "lng": -1.55
   }
