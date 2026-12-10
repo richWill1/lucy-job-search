@@ -1,21 +1,5 @@
 [
   {
-    "title": "Administrative Assistant",
-    "company": "Holy Name Catholic Voluntary Academy",
-    "location": "LEEDS Yorkshire and the Humber LS16 6NF",
-    "type": "Administration",
-    "hours": "full",
-    "pay": "See live advert",
-    "close": "2026-12-10",
-    "posted": "2026-11-19",
-    "deadline": "2026-12-10",
-    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
-    "url": "https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-holy-name-catholic-voluntary-academy",
-    "source": "Teaching Vacancies — Leeds",
-    "lat": 53.8,
-    "lng": -1.55
-  },
-  {
     "title": "PA to Principal & Office Manager",
     "company": "Outwood Grange Academies Trust",
     "location": "Normanton en WF1 2PF",
@@ -448,6 +432,22 @@
     "lng": -1.55
   },
   {
+    "title": "Business Administration Officer",
+    "company": "UK Health Security Agency",
+    "location": "Leeds en",
+    "type": "Administration",
+    "hours": "part",
+    "pay": "£27,268–£28,935",
+    "close": "2026-12-24",
+    "posted": "2026-12-10",
+    "deadline": "2026-12-24",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://www.leedsjobs.com/job/UrcYD03l/business-administration-officer",
+    "source": "Leeds Jobs",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
     "title": "Document Services Administrator",
     "company": "Leeds Building Society",
     "location": "Leeds Leeds",
@@ -752,6 +752,22 @@
     "lng": -1.55
   },
   {
+    "title": "Attendance & Admissions Officer",
+    "company": "Highfield School",
+    "location": "Ossett Yorkshire and the Humber WF5 9BS",
+    "type": "Administration",
+    "hours": "full",
+    "pay": "See live advert",
+    "close": "2027-01-03",
+    "posted": "2026-12-10",
+    "deadline": "2027-01-03",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://teaching-vacancies.service.gov.uk/jobs/attendance-admissions-officer-highfield-school-ossett-west-yorkshire",
+    "source": "Teaching Vacancies",
+    "lat": 53.68,
+    "lng": -1.545
+  },
+  {
     "title": "Payroll Administrator",
     "company": "Marks Sattin (UK) Ltd",
     "location": "Leeds Leeds",
@@ -1004,6 +1020,22 @@
     "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
     "url": "https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-mount-st-mary-s-catholic-high-school-leeds-west-yorkshire",
     "source": "Teaching Vacancies — Leeds",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
+    "title": "DB Pensions Senior Admin Manager - hybrid Leeds",
+    "company": "Profile Search & Selection Ltd",
+    "location": "Leeds Leeds",
+    "type": "Administration",
+    "hours": "full",
+    "pay": "See live advert",
+    "close": "2027-01-11",
+    "posted": "2026-12-10",
+    "deadline": "2027-01-11",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://www.leedsjobs.com/job/4IhSfNNKF/db-pensions-senior-admin-manager-hybrid-leeds",
+    "source": "Leeds Jobs",
     "lat": 53.8,
     "lng": -1.55
   },
