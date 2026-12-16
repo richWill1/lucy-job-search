@@ -912,6 +912,22 @@
     "lng": -1.478
   },
   {
+    "title": "Business Support Officer - HR",
+    "company": "Waterton Academy Trust",
+    "location": "Wakefield None WF2 6LD",
+    "type": "Administration",
+    "hours": "hybrid",
+    "pay": "See live advert",
+    "close": "2027-01-04",
+    "posted": "2026-12-16",
+    "deadline": "2027-01-04",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-hr-waterton-academy-trust-wakefield-not-recorded",
+    "source": "Teaching Vacancies",
+    "lat": 53.712,
+    "lng": -1.478
+  },
+  {
     "title": "Office Manager",
     "company": "Beckfoot Priestthorpe Primary School &amp; Nursery",
     "location": "Bingley West Yorkshire BD16 4JS",
@@ -1296,6 +1312,22 @@
     "lng": -1.55
   },
   {
+    "title": "Admin Support Engineer",
+    "company": "ECS",
+    "location": "Leeds Leeds",
+    "type": "Administration",
+    "hours": "full",
+    "pay": "£130–£130",
+    "close": "2027-01-16",
+    "posted": "2026-12-16",
+    "deadline": "2027-01-16",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://www.leedsjobs.com/job/4deEqIhmF/admin-support-engineer",
+    "source": "Leeds Jobs",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
     "title": "Operations Administrator (Flexible Hours)",
     "company": "Rise Technical Recruitment Limited",
     "location": "Leeds Leeds",
@@ -1323,6 +1355,22 @@
     "deadline": "2027-01-16",
     "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
     "url": "https://www.leedsjobs.com/job/vPdLIcMxF/contract-administrator",
+    "source": "Leeds Jobs",
+    "lat": 53.8,
+    "lng": -1.55
+  },
+  {
+    "title": "Contract Administrator",
+    "company": "Sureserve Group",
+    "location": "Leeds Leeds",
+    "type": "Administration",
+    "hours": "full",
+    "pay": "See live advert",
+    "close": "2027-01-16",
+    "posted": "2026-12-16",
+    "deadline": "2027-01-16",
+    "fit": "Daily-scraped vacancy matching the search criteria. Check the live advert and person specification before applying.",
+    "url": "https://www.leedsjobs.com/job/hzzdHj3MF/contract-administrator",
     "source": "Leeds Jobs",
     "lat": 53.8,
     "lng": -1.55
